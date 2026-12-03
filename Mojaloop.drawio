@@ -54,6 +54,15 @@
         <mxCell id="TrSAGhpfzWYLCh1Y0HBP-13" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Connection Manager UI&lt;/h1&gt;&lt;p&gt;User interface for connection management.&lt;/p&gt;" vertex="1">
           <mxGeometry height="120" width="190" x="60" y="120" as="geometry" />
         </mxCell>
+        <mxCell id="TrSAGhpfzWYLCh1Y0HBP-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ol&gt;&lt;li&gt;&lt;strong&gt;Administration → DFSPs:&lt;/strong&gt; Find the DFSP you added and inspect its details. Creating the entry establishes the participant record; its connection details and certificates may still need to be configured.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="90" width="470" x="240" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="TrSAGhpfzWYLCh1Y0HBP-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ol start=&quot;2&quot;&gt;&lt;li&gt;&lt;strong&gt;Endpoint Configuration:&lt;/strong&gt; Explore the hub’s addresses and URLs. These describe where participants can reach the hub.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="90" width="470" x="260" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="TrSAGhpfzWYLCh1Y0HBP-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ol start=&quot;2&quot;&gt;&lt;li&gt;&lt;strong&gt;Endpoint Configuration:&lt;/strong&gt; Explore the hub’s addresses and URLs. These describe where participants can reach the hub.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="90" width="470" x="240" y="940" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
