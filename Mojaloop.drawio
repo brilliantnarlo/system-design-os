@@ -107,7 +107,7 @@
           <mxGeometry height="30" width="600" x="-145" y="1580" as="geometry" />
         </mxCell>
         <mxCell id="TrSAGhpfzWYLCh1Y0HBP-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="560" width="670" x="1650" y="60" as="geometry" />
+          <mxGeometry height="920" width="670" x="1650" y="60" as="geometry" />
         </mxCell>
         <mxCell id="TrSAGhpfzWYLCh1Y0HBP-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Traefik" vertex="1">
           <mxGeometry height="60" width="180" x="2035" y="270" as="geometry" />
@@ -115,7 +115,7 @@
         <mxCell id="TrSAGhpfzWYLCh1Y0HBP-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Proxy (Socat)" vertex="1">
           <mxGeometry height="60" width="180" x="2035" y="350" as="geometry" />
         </mxCell>
-        <mxCell id="TrSAGhpfzWYLCh1Y0HBP-33" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="«Repository»&lt;br&gt;Connection Manager UI" vertex="1">
+        <mxCell id="TrSAGhpfzWYLCh1Y0HBP-33" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="«Repository»&lt;br&gt;Connection Manager API" vertex="1">
           <mxGeometry height="90" width="180" x="1900" y="110" as="geometry" />
         </mxCell>
         <mxCell id="TrSAGhpfzWYLCh1Y0HBP-34" parent="TrSAGhpfzWYLCh1Y0HBP-33" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
@@ -166,7 +166,7 @@
           <mxGeometry height="60" width="180" x="2035" y="670" as="geometry" />
         </mxCell>
         <mxCell id="TrSAGhpfzWYLCh1Y0HBP-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Keycloak" vertex="1">
-          <mxGeometry height="60" width="180" x="2040" y="750" as="geometry" />
+          <mxGeometry height="60" width="180" x="2035" y="750" as="geometry" />
         </mxCell>
         <mxCell id="TrSAGhpfzWYLCh1Y0HBP-46" edge="1" parent="1" source="TrSAGhpfzWYLCh1Y0HBP-33" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="TrSAGhpfzWYLCh1Y0HBP-42" value="">
           <mxGeometry height="100" relative="1" width="100" as="geometry">
