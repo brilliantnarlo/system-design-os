@@ -1,0 +1,16 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Xn0Q67-vc9uO-42IBQwQ">
+    <mxGraphModel dx="1030" dy="704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3zanwPWCOruxKKqUwHAZ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Connection Manager UI" vertex="1">
+          <mxGeometry height="60" width="180" x="360" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="3zanwPWCOruxKKqUwHAZ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Connection Manager API" vertex="1">
+          <mxGeometry height="60" width="180" x="360" y="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
