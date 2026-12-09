@@ -8,7 +8,7 @@
           <mxGeometry height="80" width="800" x="25" y="60" as="geometry" />
         </mxCell>
         <mxCell id="8TS2ysz05w_B26Ey232E-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
-          <mxGeometry height="80" width="800" x="20" y="190" as="geometry" />
+          <mxGeometry height="110" width="800" x="20" y="190" as="geometry" />
         </mxCell>
         <mxCell id="8TS2ysz05w_B26Ey232E-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Rust" vertex="1">
           <mxGeometry height="60" width="120" x="80" y="70" as="geometry" />
@@ -87,6 +87,15 @@
             <mxPoint x="430" y="260" as="sourcePoint" />
             <mxPoint x="480" y="210" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="8TS2ysz05w_B26Ey232E-21" edge="1" parent="1" source="8TS2ysz05w_B26Ey232E-9" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="8TS2ysz05w_B26Ey232E-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="430" as="sourcePoint" />
+            <mxPoint x="500" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8TS2ysz05w_B26Ey232E-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Language Adapter Layer" vertex="1">
+          <mxGeometry height="30" width="100" x="390" y="260" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
